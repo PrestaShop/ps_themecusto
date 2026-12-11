@@ -3,7 +3,7 @@
 ## About
 
 Easily build your homepage: access the main front office modules and quickly configure them.
-This module is only compatible with PrestaShop 1.7 and more.
+This module is only compatible with PrestaShop 8.2.0 and more.
 
 ## Multistore compatibility
 
