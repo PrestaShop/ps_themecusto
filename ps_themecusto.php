@@ -260,7 +260,7 @@ class ps_themecusto extends Module
     {
         /** @var array|bool $result */
         $result = Profile::getProfileAccess(
-            (int) Context::getContext()->cookie->profile,
+            (int) Context::getContext()->employee->id_profile,
             (int) Tab::getIdFromClassName($this->controller_name[0])
         );
         if (!is_array($result) || !isset($result['edit'])) {
