@@ -61,7 +61,7 @@ class ps_themecusto extends Module
             ];
         }
 
-        $this->ps_versions_compliancy = ['min' => '1.7', 'max' => _PS_VERSION_];
+        $this->ps_versions_compliancy = ['min' => '8.2.0', 'max' => _PS_VERSION_];
 
         $this->displayName = $this->trans('Theme Customization');
         $this->description = $this->trans('Easily build your homepage: access the main front office modules and quickly configure them. Feature available on Design > Theme & Logo page.');
@@ -260,7 +260,7 @@ class ps_themecusto extends Module
     {
         /** @var array|bool $result */
         $result = Profile::getProfileAccess(
-            (int) Context::getContext()->cookie->profile,
+            (int) Context::getContext()->employee->id_profile,
             (int) Tab::getIdFromClassName($this->controller_name[0])
         );
         if (!is_array($result) || !isset($result['edit'])) {
